@@ -38,7 +38,8 @@ i'm Blake, aka **blazebsc** a student from NZ who loves tinkering with code and 
 
 <div align="center">
 
-![Github Stats](https://awesome-github-stats.azurewebsites.net/user-stats/blazebsc?cardType=level&theme=github-dark&fontFamily=JetBrains%20Mono&preferLogin=false)
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=blazebsc&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true" alt="Blake's GitHub stats" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=blazebsc&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top languages" />
 
 </div>
 
@@ -50,5 +51,3 @@ i'm Blake, aka **blazebsc** a student from NZ who loves tinkering with code and 
 |---------|-------------|-------|
 | [**portfolio**](https://blake7.eu.org) | my personal site — built with plain HTML & CSS, no frameworks | `HTML` `CSS` `GitHub Pages` |
 | more coming soon... | always building something | 🔧 |
-
-</div>
