@@ -38,8 +38,8 @@ i'm Blake, aka **blazebsc** a student from NZ who loves tinkering with code and 
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=blazebsc&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true" alt="Blake's GitHub stats" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=blazebsc&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top languages" />
+<img height="180em" src="https://gh-stats.blakeisfruity.workers.dev/api?username=blazebsc" alt="Blake's GitHub stats" />
+<img height="180em" src="https://gh-stats.blakeisfruity.workers.dev/api?username=blazebsc&type=languages" alt="Top languages" />
 
 </div>
 
